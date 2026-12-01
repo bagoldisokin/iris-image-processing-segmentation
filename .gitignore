@@ -1,0 +1,21 @@
+# Python
+__pycache__/
+*.py[cod]
+.ipynb_checkpoints/
+.venv/
+venv/
+.env
+
+# Local datasets and biometric data
+data/MMU-Iris-Database/
+data/**/*.bmp
+data/**/*.png
+data/**/*.jpg
+data/**/*.jpeg
+
+# Model and generated artifacts
+*.keras
+*.h5
+*.model
+*.weights.h5
+results/generated/
