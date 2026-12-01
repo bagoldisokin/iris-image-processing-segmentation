@@ -1,0 +1,6 @@
+experiment,method,accuracy,weighted_precision,weighted_recall,weighted_f1,dice,iou,notes
+CNN classification,No additional filter,0.2593,0.2193,0.2593,0.2198,,,Recorded notebook output; validation split also used for final evaluation
+CNN classification,Gaussian filter,0.1185,0.0893,0.1185,0.0915,,,Recorded notebook output; validation split also used for final evaluation
+CNN classification,Median filter,0.1185,0.0939,0.1185,0.0953,,,Recorded notebook output; validation split also used for final evaluation
+Iris segmentation,Hough Circle,,,,,0.2302,0.1571,Compared against Hough-derived pseudo masks; resized-image scale mismatch
+Iris segmentation,U-Net,,,,,0.7823,0.6639,"Trained and evaluated against Hough-derived pseudo masks, not manual ground truth"
